@@ -5,7 +5,7 @@ Novolis registry, inspect packages, and manage local installs.
 
 ## Prerequisites
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download)
+- [.NET 11 SDK](https://dotnet.microsoft.com/download)
 
 ## Install the tool
 
